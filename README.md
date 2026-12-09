@@ -2,6 +2,8 @@
 
 An end-to-end automated content agency workflow built with **n8n**, **Google Gemini 2.5 Flash**, **Google Sheets**, and **Gmail**. It takes client content briefs via a form, generates brand-aligned content across 8 specialized skills, logs outputs in a database, and delivers the final draft directly to the client's inbox—with zero manual intervention.
 
+<img width="1700" height="896" alt="8-Skill Autonomous Content Agency Agent" src="https://github.com/user-attachments/assets/fdfd8dc5-e8fc-46d0-a7c5-72f416f4a726" />
+
 ## ✨ 8 Core Content Skills Included
 1. **Brand Voice Training**
 2. **SEO Blog Production**
